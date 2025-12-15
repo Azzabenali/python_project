@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Top IPs - Honeypot Admin{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Top IPs</h1>
+
+<table class="table table-striped table-bordered">
+    <thead class="thead-dark">
+        <tr>
+            <th>Rank</th>
+            <th>IP Address</th>
+            <th>Request Count</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for ip in ips %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ ip.ip_address }}</td>
+            <td>{{ ip.request_count }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

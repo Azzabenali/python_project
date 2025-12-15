@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}Logs - Honeypot Admin{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Logs des Requêtes</h1>
+
+<table class="table table-striped table-bordered">
+    <thead class="thead-dark">
+        <tr>
+            <th>Timestamp</th>
+            <th>IP</th>
+            <th>Méthode</th>
+            <th>Chemin</th>
+            <th>User Agent</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for log in logs %}
+        <tr>
+            <td>{{ log.timestamp }}</td>
+            <td>{{ log.ip_address }}</td>
+            <td>{{ log.method }}</td>
+            <td>{{ log.path }}</td>
+            <td>{{ log.user_agent | truncate(50) }}</td>
+            <td>
+                {% if log.is_suspicious %}
+                    <span class="badge badge-danger">Suspect</span>
+                {% else %}
+                    <span class="badge badge-success">OK</span>
+                {% endif %}
+            </td>
+            <td><a href="#" class="btn btn-sm btn-info" data-toggle="modal" data-target="#logModal{{ log.id }}">Détails</a></td>
+        </tr>
+
+        <!-- Modal -->
+        <div class="modal fade" id="logModal{{ log.id }}" tabindex="-1" role="dialog" aria-labelledby="logModalLabel{{ log.id }}" aria-hidden="true">
+            <div class="modal-dialog modal-lg" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="logModalLabel{{ log.id }}">Détails du Log #{{ log.id }}</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Timestamp:</strong> {{ log.timestamp }}</p>
+                        <p><strong>IP Address:</strong> {{ log.ip_address }}</p>
+                        <p><strong>Method:</strong> {{ log.method }}</p>
+                        <p><strong>Path:</strong> {{ log.path }}</p>
+                        <p><strong>User Agent:</strong> {{ log.user_agent }}</p>
+                        <p><strong>Referer:</strong> {{ log.referer }}</p>
+                        <p><strong>Response Status:</strong> {{ log.response_status }}</p>
+                        <p><strong>Response Size:</strong> {{ log.response_size }} bytes</p>
+                        <p><strong>Suspicious:</strong> {{ "Oui" if log.is_suspicious else "Non" }}</p>
+                        <p><strong>Attack Type:</strong> {{ log.attack_type }}</p>
+                        <p><strong>Severity:</strong> {{ log.severity }}</p>
+                        <hr>
+                        <h6>Headers:</h6>
+                        <pre><code>{{ log.headers }}</code></pre>
+                        <hr>
+                        <h6>Query Params:</h6>
+                        <pre><code>{{ log.query_params }}</code></pre>
+                        <hr>
+                        <h6>POST Data:</h6>
+                        <pre><code>{{ log.post_data }}</code></pre>
+                        <hr>
+                        <h6>Cookies:</h6>
+                        <pre><code>{{ log.cookies }}</code></pre>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Honeypot Admin{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h1 class="mb-4">Dashboard</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Requêtes Totales</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ stats.get('total_requests', 0) }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-danger mb-3">
+            <div class="card-header">Requêtes Suspectes</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ stats.get('suspicious_requests', 0) }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info mb-3">
+            <div class="card-header">IPs Uniques</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ stats.get('unique_ips', 0) }}</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-header">Requêtes (dernière heure)</div>
+            <div class="card-body">
+                <h5 class="card-title">{{ stats.get('requests_last_hour', 0) }}</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <h3>Exporter les Logs</h3>
+        <a href="{{ url_for('export_logs', format='json') }}" class="btn btn-secondary">Exporter en JSON</a>
+        <a href="{{ url_for('export_logs', format='csv') }}" class="btn btn-secondary">Exporter en CSV</a>
+        <a href="{{ url_for('export_logs', format='txt') }}" class="btn btn-secondary">Exporter en TXT</a>
+    </div>
+</div>
+
+{% endblock %}
