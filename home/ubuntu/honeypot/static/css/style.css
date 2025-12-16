@@ -1,97 +1,124 @@
-/* Styles personnalisés pour le Honeypot Admin */
-
 body {
+    background-color: #f4f7f6; /* Un gris très clair pour le fond */
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f8f9fa;
 }
 
-.navbar {
-    margin-bottom: 20px;
+/* Conteneur principal pour centrer et ajouter un peu de marge */
+.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
 }
 
+/* Titre principal */
+h1 {
+    color: #343a40; /* Couleur sombre pour le contraste */
+    font-weight: 600;
+    border-bottom: 3px solid #007bff; /* Soulignement bleu pour le titre */
+    padding-bottom: 10px;
+}
+
+/* 2. Cartes de statistiques (Cards) */
 .card {
-    margin-bottom: 20px;
+    border: none;
+    border-radius: 15px; /* Coins arrondis */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Assure que le contenu ne dépasse pas les coins arrondis */
 }
 
+.card:hover {
+    transform: translateY(-5px); /* Léger soulèvement au survol */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Ombre plus prononcée */
+}
+
+/* Styles pour les en-têtes de carte */
 .card-header {
-    font-size: 16px;
-    font-weight: bold;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    border-bottom: none;
+    background-color: rgba(255, 255, 255, 0.1); /* Légère transparence pour l'en-tête */
 }
 
-.card-body {
-    text-align: center;
-}
-
+/* Styles pour les titres de carte (les chiffres) */
 .card-title {
-    font-size: 32px;
-    font-weight: bold;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0;
 }
 
-.table {
-    background-color: white;
+/* Couleurs de fond personnalisées pour les cartes (en utilisant les classes Bootstrap existantes) */
+.bg-primary {
+    background: linear-gradient(45deg, #007bff, #0056b3) !important;
 }
 
-.table thead {
-    background-color: #343a40;
-    color: white;
+.bg-danger {
+    background: linear-gradient(45deg, #dc3545, #a71d2a) !important;
 }
 
-.table th {
-    font-weight: bold;
+.bg-info {
+    background: linear-gradient(45deg, #17a2b8, #0f6674) !important;
 }
 
-.badge {
-    font-size: 12px;
-    padding: 5px 10px;
+.bg-warning {
+    background: linear-gradient(45deg, #ffc107, #d39e00) !important;
+    color: #343a40 !important; /* Texte sombre pour la carte jaune */
 }
 
-.modal-body pre {
-    background-color: #f8f9fa;
-    border: 1px solid #dee2e6;
-    padding: 10px;
-    border-radius: 5px;
-    overflow-x: auto;
+/* S'assurer que le texte est blanc pour les cartes sombres */
+.bg-primary .card-header, .bg-danger .card-header, .bg-info .card-header {
+    color: #ffffff;
 }
 
-.modal-body code {
-    white-space: pre-wrap;
-    word-wrap: break-word;
+/* 3. Section d'exportation des logs */
+h3 {
+    color: #343a40;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ccc;
 }
 
-.btn-info {
-    background-color: #17a2b8;
+/* Boutons d'exportation */
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #ffffff;
+    font-weight: 500;
+    margin-right: 10px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+    transform: translateY(-2px);
+}
+
+/* Ajout de couleurs spécifiques aux boutons pour les rendre plus "attrayants" */
+.col-md-12 a.btn:nth-child(1) { /* JSON */
+    background-color: #28a745; /* Vert */
+    border-color: #28a745;
+}
+.col-md-12 a.btn:nth-child(1):hover {
+    background-color: #1e7e34;
+    border-color: #1c7430;
+}
+
+.col-md-12 a.btn:nth-child(2) { /* CSV */
+    background-color: #ffc107; /* Jaune */
+    border-color: #ffc107;
+    color: #343a40;
+}
+.col-md-12 a.btn:nth-child(2):hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+    color: #343a40;
+}
+
+.col-md-12 a.btn:nth-child(3) { /* TXT */
+    background-color: #17a2b8; /* Cyan */
     border-color: #17a2b8;
 }
-
-.btn-info:hover {
+.col-md-12 a.btn:nth-child(3):hover {
     background-color: #138496;
-    border-color: #138496;
-}
-
-.alert {
-    margin-top: 20px;
-}
-
-.alert-success {
-    background-color: #d4edda;
-    border-color: #c3e6cb;
-    color: #155724;
-}
-
-.alert-danger {
-    background-color: #f8d7da;
-    border-color: #f5c6cb;
-    color: #721c24;
-}
-
-.alert-info {
-    background-color: #d1ecf1;
-    border-color: #bee5eb;
-    color: #0c5460;
-}
-
-.alert-warning {
-    background-color: #fff3cd;
-    border-color: #ffeaa7;
-    color: #856404;
+    border-color: #117a8b;
 }

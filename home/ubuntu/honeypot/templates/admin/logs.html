@@ -2,11 +2,143 @@
 
 {% block title %}Logs - Honeypot Admin{% endblock %}
 
-{% block content %}
-<h1 class="mb-4">Logs des Requêtes</h1>
+{% block head %}
+{{ super() }}
+<style>
+:root {
+    --cyan: #17a2b8;
+    --green: #28a745;
+    --red: #dc3545;
+    --dark: #2c3e50;
+    --light: #f4f6f9;
+}
 
-<table class="table table-striped table-bordered">
-    <thead class="thead-dark">
+/* Title */
+.page-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, var(--cyan), var(--green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Card */
+.logs-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Table */
+.table {
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+.table thead {
+    background: linear-gradient(90deg, var(--cyan), #138496);
+    color: #fff;
+}
+
+.table thead th {
+    border: none;
+    padding: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-size: 0.85rem;
+}
+
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #e9f7ef;
+    transform: scale(1.01);
+}
+
+.table td {
+    padding: 14px 16px;
+    vertical-align: middle;
+    border-top: 1px solid #dee2e6;
+}
+
+/* IP */
+.ip-text {
+    font-family: monospace;
+    color: var(--dark);
+}
+
+/* Method badge */
+.method-badge {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    background: rgba(23,162,184,0.15);
+    color: var(--cyan);
+}
+
+/* Status badges */
+.badge-ok {
+    background: rgba(40,167,69,0.15);
+    color: var(--green);
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.badge-suspicious {
+    background: rgba(220,53,69,0.15);
+    color: var(--red);
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Details button */
+.btn-details {
+    background: linear-gradient(90deg, var(--cyan), var(--green));
+    border: none;
+    color: #fff;
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 0.8rem;
+}
+
+.btn-details:hover {
+    opacity: 0.9;
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 18px;
+}
+
+.modal-header {
+    background: linear-gradient(90deg, var(--cyan), var(--green));
+    color: #fff;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.modal-body pre {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 0.85rem;
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<h1 class="page-title">📜 Logs des Requêtes</h1>
+
+<div class="logs-card">
+<table class="table table-hover">
+    <thead>
         <tr>
             <th>Timestamp</th>
             <th>IP</th>
@@ -21,57 +153,48 @@
         {% for log in logs %}
         <tr>
             <td>{{ log.timestamp }}</td>
-            <td>{{ log.ip_address }}</td>
-            <td>{{ log.method }}</td>
+            <td class="ip-text">{{ log.ip_address }}</td>
+            <td><span class="method-badge">{{ log.method }}</span></td>
             <td>{{ log.path }}</td>
-            <td>{{ log.user_agent | truncate(50) }}</td>
+            <td>{{ log.user_agent | truncate(45) }}</td>
             <td>
                 {% if log.is_suspicious %}
-                    <span class="badge badge-danger">Suspect</span>
+                    <span class="badge-suspicious">🚨 Suspect</span>
                 {% else %}
-                    <span class="badge badge-success">OK</span>
+                    <span class="badge-ok">✔ OK</span>
                 {% endif %}
             </td>
-            <td><a href="#" class="btn btn-sm btn-info" data-toggle="modal" data-target="#logModal{{ log.id }}">Détails</a></td>
+            <td>
+                <button class="btn btn-details" data-toggle="modal" data-target="#logModal{{ log.id }}">
+                    Détails
+                </button>
+            </td>
         </tr>
 
         <!-- Modal -->
-        <div class="modal fade" id="logModal{{ log.id }}" tabindex="-1" role="dialog" aria-labelledby="logModalLabel{{ log.id }}" aria-hidden="true">
-            <div class="modal-dialog modal-lg" role="document">
+        <div class="modal fade" id="logModal{{ log.id }}" tabindex="-1">
+            <div class="modal-dialog modal-lg">
                 <div class="modal-content">
                     <div class="modal-header">
-                        <h5 class="modal-title" id="logModalLabel{{ log.id }}">Détails du Log #{{ log.id }}</h5>
-                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                        </button>
+                        <h5 class="modal-title">Détails Log #{{ log.id }}</h5>
+                        <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
                     </div>
                     <div class="modal-body">
-                        <p><strong>Timestamp:</strong> {{ log.timestamp }}</p>
-                        <p><strong>IP Address:</strong> {{ log.ip_address }}</p>
-                        <p><strong>Method:</strong> {{ log.method }}</p>
-                        <p><strong>Path:</strong> {{ log.path }}</p>
-                        <p><strong>User Agent:</strong> {{ log.user_agent }}</p>
-                        <p><strong>Referer:</strong> {{ log.referer }}</p>
-                        <p><strong>Response Status:</strong> {{ log.response_status }}</p>
-                        <p><strong>Response Size:</strong> {{ log.response_size }} bytes</p>
-                        <p><strong>Suspicious:</strong> {{ "Oui" if log.is_suspicious else "Non" }}</p>
-                        <p><strong>Attack Type:</strong> {{ log.attack_type }}</p>
-                        <p><strong>Severity:</strong> {{ log.severity }}</p>
+                        <p><strong>IP :</strong> {{ log.ip_address }}</p>
+                        <p><strong>Method :</strong> {{ log.method }}</p>
+                        <p><strong>Path :</strong> {{ log.path }}</p>
+                        <p><strong>Status :</strong> {{ log.response_status }}</p>
+                        <p><strong>Attack Type :</strong> {{ log.attack_type }}</p>
+                        <p><strong>Severity :</strong> {{ log.severity }}</p>
                         <hr>
-                        <h6>Headers:</h6>
-                        <pre><code>{{ log.headers }}</code></pre>
-                        <hr>
-                        <h6>Query Params:</h6>
-                        <pre><code>{{ log.query_params }}</code></pre>
-                        <hr>
-                        <h6>POST Data:</h6>
-                        <pre><code>{{ log.post_data }}</code></pre>
-                        <hr>
-                        <h6>Cookies:</h6>
-                        <pre><code>{{ log.cookies }}</code></pre>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+                        <h6>Headers</h6>
+                        <pre>{{ log.headers }}</pre>
+                        <h6>Query Params</h6>
+                        <pre>{{ log.query_params }}</pre>
+                        <h6>POST Data</h6>
+                        <pre>{{ log.post_data }}</pre>
+                        <h6>Cookies</h6>
+                        <pre>{{ log.cookies }}</pre>
                     </div>
                 </div>
             </div>
@@ -79,4 +202,5 @@
         {% endfor %}
     </tbody>
 </table>
+</div>
 {% endblock %}

@@ -20,7 +20,7 @@ logs = db_manager.get_all_requests(limit=1000)
 print(f"{len(logs)} logs récupérés")
 
 # Générer le rapport
-d = "\n[Génération du rapport...]", end=" ")
+d = "\n[Génération du rapport...]", end=" "
 report = generate_attack_report(logs)
 print("Rapport généré")
 

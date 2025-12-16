@@ -1,0 +1,71 @@
+/* 1. Arrière-plan */
+body {
+    /* Remplacer le fond uni par un dégradé doux et moderne */
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex; /* Assurer le centrage vertical et horizontal */
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 2. Conteneur du formulaire de connexion */
+.login-form {
+    background-color: #ffffff; /* Fond blanc pour le formulaire */
+    padding: 40px; /* Plus de padding */
+    border-radius: 15px; /* Coins arrondis */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Ombre élégante */
+    max-width: 380px; /* Légèrement plus large */
+    width: 100%;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.login-form:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); /* Ombre plus prononcée au survol */
+}
+
+/* 3. Titre */
+.login-form h1 {
+    color: #007bff; /* Couleur primaire pour le titre */
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+/* 4. Champs de formulaire */
+.form-control {
+    border-radius: 8px; /* Coins arrondis pour les champs */
+    border: 1px solid #ced4da;
+    padding: 12px 15px;
+    height: auto; /* Ajustement de la hauteur */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #007bff; /* Bordure bleue au focus */
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); /* Ombre de focus Bootstrap */
+}
+
+/* 5. Bouton de connexion */
+.btn-primary {
+    /* Dégradé pour le bouton */
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 15px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #0056b3, #003f7f);
+    transform: translateY(-2px); /* Léger soulèvement au survol */
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* 6. Messages Flash */
+.alert {
+    border-radius: 8px;
+    font-size: 0.9rem;}

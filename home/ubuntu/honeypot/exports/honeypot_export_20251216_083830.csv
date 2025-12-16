@@ -1,0 +1,608 @@
+id,timestamp,ip_address,method,path,user_agent,referer,headers,query_params,post_data,cookies,response_status,response_size,is_suspicious,attack_type,severity
+47,2025-12-16 08:31:52,127.0.0.1,GET,/favicon.ico,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Accept"": ""image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""no-cors"",
+  ""Sec-Fetch-Dest"": ""image"",
+  ""Referer"": ""http://127.0.0.1:8080/"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+46,2025-12-16 08:31:49,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+45,2025-12-15 18:56:18,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7"",
+  ""Cookie"": ""session=eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}",{},,"{
+  ""session"": ""eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}",404,71,0,,low
+44,2025-12-15 18:52:53,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/wp-admin,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Referer"": ""http://127.0.0.1:8080/wp-admin"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7"",
+  ""Cookie"": ""session=eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}","{
+  ""username"": ""molkabenromdhane@gmail.com"",
+  ""password"": ""azza""
+}",,"{
+  ""session"": ""eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}",200,153,1,directory_access,medium
+43,2025-12-15 18:52:43,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7"",
+  ""Cookie"": ""session=eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}",{},,"{
+  ""session"": ""eyJsb2dnZWRfaW4iOnRydWV9.aUBKmQ.5kG0d9rXKCvHpekPenN0iV4tIq0""
+}",200,153,1,directory_access,medium
+42,2025-12-15 18:49:38,127.0.0.1,GET,/search,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7"",
+  ""Cookie"": ""session=eyJsb2dnZWRfaW4iOnRydWV9.aUBJ1Q.yQk5m2LSOL2wXg_L8Hz30DyXU0U""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,"{
+  ""session"": ""eyJsb2dnZWRfaW4iOnRydWV9.aUBJ1Q.yQk5m2LSOL2wXg_L8Hz30DyXU0U""
+}",404,71,1,sql_injection,high
+41,2025-12-15 18:47:29,127.0.0.1,GET,/favicon.ico,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/logs,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Accept"": ""image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""no-cors"",
+  ""Sec-Fetch-Dest"": ""image"",
+  ""Referer"": ""http://127.0.0.1:8080/logs"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+40,2025-12-15 18:47:24,127.0.0.1,GET,/logs,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+39,2025-12-15 18:47:20,192.168.1.100,GET,/,python-requests/2.32.3,http://evil.com,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive"",
+  ""X-Forwarded-For"": ""192.168.1.100"",
+  ""Referer"": ""http://evil.com""
+}",{},,{},404,71,0,,low
+38,2025-12-15 18:47:18,127.0.0.1,GET,/wp-admin,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},200,153,1,directory_access,medium
+37,2025-12-15 18:47:12,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+36,2025-12-15 18:47:10,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""test"",
+  ""page"": ""1""
+}",,{},404,71,0,,low
+35,2025-12-15 18:47:06,127.0.0.1,GET,/test,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},404,71,0,,low
+34,2025-12-08 20:47:06,192.168.1.100,GET,/,python-requests/2.32.3,http://evil.com,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive"",
+  ""X-Forwarded-For"": ""192.168.1.100"",
+  ""Referer"": ""http://evil.com""
+}",{},,{},404,71,0,,low
+33,2025-12-08 20:47:04,127.0.0.1,GET,/wp-admin,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},200,153,1,directory_access,medium
+32,2025-12-08 20:46:57,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+31,2025-12-08 20:46:55,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""test"",
+  ""page"": ""1""
+}",,{},404,71,0,,low
+30,2025-12-08 20:46:51,127.0.0.1,GET,/test,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},404,71,0,,low
+29,2025-12-08 20:37:28,192.168.1.100,GET,/,python-requests/2.32.3,http://evil.com,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive"",
+  ""X-Forwarded-For"": ""192.168.1.100"",
+  ""Referer"": ""http://evil.com""
+}",{},,{},404,71,0,,low
+28,2025-12-08 20:37:26,127.0.0.1,GET,/wp-admin,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},200,153,1,directory_access,medium
+27,2025-12-08 20:37:20,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+26,2025-12-08 20:37:18,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""test"",
+  ""page"": ""1""
+}",,{},404,71,0,,low
+25,2025-12-08 20:37:14,127.0.0.1,GET,/test,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},404,71,0,,low
+24,2025-12-08 20:36:18,127.0.0.1,GET,/test,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""localhost:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""cross-site"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+23,2025-12-08 20:35:44,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+22,2025-12-08 20:32:26,127.0.0.1,GET,/search,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""localhost:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""cross-site"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""q"": ""hello""
+}",,{},404,71,0,,low
+21,2025-12-08 20:32:08,127.0.0.1,GET,/test,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""localhost:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""cross-site"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+20,2025-12-08 20:29:19,127.0.0.1,GET,/favicon.ico,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://localhost:8080/,"{
+  ""Host"": ""localhost:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Accept"": ""image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""no-cors"",
+  ""Sec-Fetch-Dest"": ""image"",
+  ""Referer"": ""http://localhost:8080/"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+19,2025-12-08 20:29:11,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""localhost:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+18,2025-12-08 20:28:43,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/wp-admin?username=azzabenali17%40gmail.com&password=azza,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Referer"": ""http://127.0.0.1:8080/wp-admin?username=azzabenali17%40gmail.com&password=azza"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""username"": ""admin"",
+  ""password"": ""password123""
+}",,{},200,153,1,directory_access,medium
+17,2025-12-08 20:26:51,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/wp-admin?username=azzabenali17%40gmail.com&password=azza,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Referer"": ""http://127.0.0.1:8080/wp-admin?username=azzabenali17%40gmail.com&password=azza"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""username"": ""azzabenali17@gmail.com"",
+  ""password"": ""azza""
+}",,{},200,153,1,directory_access,medium
+16,2025-12-08 20:25:05,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+15,2025-12-08 20:24:55,127.0.0.1,GET,/search,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+14,2025-12-08 20:24:47,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},200,153,1,directory_access,medium
+13,2025-12-08 20:20:18,127.0.0.1,GET,/test,curl/8.14.1,,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""User-Agent"": ""curl/8.14.1"",
+  ""Accept"": ""*/*""
+}",{},,{},404,71,0,,low
+12,2025-12-08 20:19:54,127.0.0.1,GET,/search,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+11,2025-12-08 20:19:28,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/wp-admin,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Referer"": ""http://127.0.0.1:8080/wp-admin"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}","{
+  ""username"": ""azzabenali17@gmail.com"",
+  ""password"": ""azza""
+}",,{},200,153,1,directory_access,medium
+10,2025-12-08 20:19:21,127.0.0.1,GET,/wp-admin,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},200,153,1,directory_access,medium
+9,2025-12-08 20:18:52,127.0.0.1,GET,/favicon.ico,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://127.0.0.1:8080/login,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Accept"": ""image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"",
+  ""Sec-Fetch-Site"": ""same-origin"",
+  ""Sec-Fetch-Mode"": ""no-cors"",
+  ""Sec-Fetch-Dest"": ""image"",
+  ""Referer"": ""http://127.0.0.1:8080/login"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+8,2025-12-08 20:02:29,192.168.1.100,GET,/,python-requests/2.32.3,http://evil.com,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive"",
+  ""X-Forwarded-For"": ""192.168.1.100"",
+  ""Referer"": ""http://evil.com""
+}",{},,{},404,71,0,,low
+7,2025-12-08 20:02:27,127.0.0.1,GET,/wp-admin,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},200,153,1,directory_access,medium
+6,2025-12-08 20:02:21,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""' OR '1'='1""
+}",,{},404,71,1,sql_injection,high
+5,2025-12-08 20:02:19,127.0.0.1,GET,/search,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}","{
+  ""q"": ""test"",
+  ""page"": ""1""
+}",,{},404,71,0,,low
+4,2025-12-08 20:02:15,127.0.0.1,GET,/test,python-requests/2.32.3,,"{
+  ""Host"": ""localhost:8080"",
+  ""User-Agent"": ""python-requests/2.32.3"",
+  ""Accept-Encoding"": ""gzip, deflate, zstd"",
+  ""Accept"": ""*/*"",
+  ""Connection"": ""keep-alive""
+}",{},,{},404,71,0,,low
+3,2025-12-08 20:00:37,192.168.1.17,GET,/favicon.ico,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",http://192.168.1.17:8080/,"{
+  ""Host"": ""192.168.1.17:8080"",
+  ""Connection"": ""keep-alive"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"",
+  ""Referer"": ""http://192.168.1.17:8080/"",
+  ""Accept-Encoding"": ""gzip, deflate"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+2,2025-12-08 20:00:32,192.168.1.17,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""192.168.1.17:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Accept-Encoding"": ""gzip, deflate"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low
+1,2025-12-08 20:00:17,127.0.0.1,GET,/,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",,"{
+  ""Host"": ""127.0.0.1:8080"",
+  ""Connection"": ""keep-alive"",
+  ""Sec-Ch-Ua"": ""\""Chromium\"";v=\""122\"", \""Not(A:Brand\"";v=\""24\"", \""Google Chrome\"";v=\""122\"""",
+  ""Sec-Ch-Ua-Mobile"": ""?0"",
+  ""Sec-Ch-Ua-Platform"": ""\""Windows\"""",
+  ""Upgrade-Insecure-Requests"": ""1"",
+  ""User-Agent"": ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"",
+  ""Accept"": ""text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"",
+  ""Sec-Fetch-Site"": ""none"",
+  ""Sec-Fetch-Mode"": ""navigate"",
+  ""Sec-Fetch-User"": ""?1"",
+  ""Sec-Fetch-Dest"": ""document"",
+  ""Accept-Encoding"": ""gzip, deflate, br, zstd"",
+  ""Accept-Language"": ""fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7""
+}",{},,{},404,71,0,,low

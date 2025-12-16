@@ -5,21 +5,122 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Honeypot Admin - Connexion</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
     <style>
-        body {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            background-color: #f8f9fa;
-        }
-        .login-form {
-            width: 100%;
-            max-width: 330px;
-            padding: 15px;
-            margin: auto;
-            text-align: center;
-        }
+   /* 1. Arrière-plan et Corps */
+/* 1. Arrière-plan clair, moderne et attirant */
+body {
+    background: linear-gradient(135deg, #f4fefe 0%, #eef7f9 40%, #e6f3f0 100%);
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #2c3e50;
+}
+
+
+
+/* 2. Conteneur du formulaire de connexion (La Carte) */
+.login-form {
+    background-color: #ffffff; /* Carte blanche pure */
+    padding: 50px; /* Plus de padding */
+    border-radius: 15px;
+    /* Ombre portée élégante et prononcée */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    max-width: 400px; /* Légèrement plus large */
+    width: 100%;
+    text-align: center;
+    transition: transform 0.4s ease-in-out;
+    position: relative;
+    overflow: hidden; /* Pour les effets internes */
+}
+
+.login-form:hover {
+    transform: scale(1.02); /* Léger zoom au survol */
+}
+
+/* 3. Titre */
+.login-form h1 {
+    color: #007bff; /* Bleu vibrant */
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 1px; /* Espacement des lettres */
+    position: relative;
+}
+
+.login-form h1::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #007bff;
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+/* 4. Champs de formulaire */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-control {
+    border: none; /* Supprimer la bordure par défaut */
+    border-bottom: 2px solid #ced4da; /* Bordure inférieure subtile */
+    border-radius: 0; /* Pas de coins arrondis pour les inputs */
+    padding: 10px 0;
+    height: auto;
+    background-color: transparent;
+    transition: border-bottom-color 0.3s ease;
+    text-align: center;
+}
+
+.form-control:focus {
+    border-bottom-color: #007bff; /* Bordure bleue au focus */
+    box-shadow: none; /* Supprimer l'ombre de focus Bootstrap */
+    background-color: transparent;
+}
+
+/* 5. Bouton de connexion */
+.btn-primary {
+    /* Dégradé plus prononcé et moderne */
+    background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+    border: none;
+    border-radius: 50px; /* Bouton pilule */
+    font-weight: 600;
+    padding: 12px 30px;
+    margin-top: 30px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #0056b3 0%, #003f7f 100%);
+    transform: translateY(-3px); /* Soulèvement plus visible */
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.6);
+}
+
+/* 6. Messages Flash */
+.alert {
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+/* Amélioration de l'accessibilité pour les labels masqués */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
     </style>
 </head>
 <body>
